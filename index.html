@@ -14,9 +14,11 @@
         <link rel="stylesheet" href="css/leaflet.photon.css">
         <link rel="stylesheet" href="css/leaflet-measure.css">
         <style>
-        #map {
-            width: 1181px;
-            height: 587px;
+        html, body, #map {
+            width: 100%;
+            height: 100%;
+            padding: 0;
+            margin: 0;
         }
         </style>
         <title>Туристическая пригодность районов
@@ -59,7 +61,7 @@
         }
         var map = L.map('map', {
             zoomControl:false, maxZoom:19, minZoom:7
-        }).fitBounds([[47.25432265940662,44.53229650046524],[52.07799023961321,59.56907058620986]]);
+        }).fitBounds([[47.732585980938524,44.33461202351103],[52.51090210539195,59.37138610925563]]);
         var hash = new L.Hash(map);
         map.attributionControl.setPrefix('<a href="https://github.com/qgis2web/qgis2web" target="_blank">qgis2web</a> &middot; <a href="https://leafletjs.com" title="A JS library for interactive maps">Leaflet</a> &middot; <a href="https://qgis.org">QGIS</a>');
         var autolinker = new Autolinker({truncate: {length: 30, location: 'smart'}});
@@ -382,6 +384,6 @@
         map.on("layerremove", function(){
             resetLabels([layer__1]);
         });
-        </script>
+        </script>        
     </body>
 </html>
